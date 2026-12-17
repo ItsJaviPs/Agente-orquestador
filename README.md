@@ -19,8 +19,28 @@ Proyecto de 2º DAM: capa de datos con Hibernate y chat con LangChain4j.
 
 Salida: todos los alumnos con sus notas y media, y después la búsqueda de "Ana".
 
+## Ejercicio 2: chat con LangChain4j
+
+- `ia/ChatModelProvider`: devuelve el `ChatModel` que se va a usar (Ollama o Groq).
+- `ia/ChatConsola`: bucle por consola que envía cada mensaje al modelo y muestra la respuesta. Termina al escribir `salir`. No usa la base de datos.
+
+### Cambiar de Ollama a Groq
+
+En `ChatModelProvider.getChatModel()` se cambia una sola línea:
+
+```java
+return crearOllama();   // Ollama en local
+return crearGroq();     // Groq
+```
+
+- **Ollama**: tener Ollama arrancado y el modelo descargado: `ollama pull llama3.2`.
+- **Groq**: crear una API key en https://console.groq.com y guardarla en la variable de entorno `GROQ_API_KEY` (en IntelliJ: *Run > Edit Configurations > Environment variables*). Se usa el modelo `openai/gpt-oss-20b` (Groq retiró `llama-3.3-70b-versatile` en agosto de 2026).
+
+Ejecuta la clase `org.example.ia.ChatConsola`.
+
 ## Etiquetas
 
 | Etiqueta | Contenido |
 |---|---|
 | `ejercicio-1` | Capa de datos con Hibernate |
+| `ejercicio-2` | Chat con LangChain4j |
