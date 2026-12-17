@@ -1,4 +1,4 @@
-# Alumnos IA
+# Agente orquestador
 
 Proyecto de 2º DAM: capa de datos con Hibernate y chat con LangChain4j.
 
@@ -10,7 +10,7 @@ Proyecto de 2º DAM: capa de datos con Hibernate y chat con LangChain4j.
 
 ### Cómo ejecutarlo
 
-1. Arranca MySQL (usuario `root`, contraseña `root`):
+1. Arranca MySQL (usuario `alumnos`, contraseña `alumnos`):
    ```bash
    docker compose up -d
    ```
